@@ -1,8 +1,8 @@
 {
-  "version": "0.33.23",
+  "version": "0.33.24",
   "zip": "Codekaefer.zip",
-  "notes": "Aufgaben 1 e und 1 f: Steckt das Blinken im Teil „für immer“, meldet die Prüfung jetzt „blinkt öfter als 5-mal“ statt einer zufälligen Zahl.",
-  "schulserver": "0.17.23",
+  "notes": "Neu: Blöcke „C++-Code“ für eigenen Code; Anmeldung fragt bei gleichem oder ähnlichem Namen nach; „Zurück zur Anmeldung“; ESP32 mit unbekanntem USB-Chip wird gefunden; USB-Stick lässt sich nach dem Schließen wieder auswerfen.",
+  "schulserver": "0.17.24",
   "schulserverZip": "Codekaefer-Schulserver.zip",
-  "schulserverNotes": "Passend zu Codekäfer 0.33.23 (keine Änderungen am Schulserver)."
+  "schulserverNotes": "Neu: Anfragen „Ich bin … von Platz …“ im Klassenzimmer (Projekte mitnehmen), Einträge im Lernstand zusammenführen, Projektzahl im Lernstand."
 }
