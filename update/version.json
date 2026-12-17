@@ -1,8 +1,8 @@
 {
-  "version": "0.33.26",
+  "version": "0.33.27",
   "zip": "Codekaefer.zip",
-  "notes": "Neu: Nach einer gelösten Aufgabe steht jetzt deutlich „Jetzt die Schaltung bauen, Arduino einstecken und hochladen!“ – mit Knopf zum Hochladen; nach dem Hochladen wird der Schritt abgehakt. Behoben: Die Prüfung „Sensor bewirkt etwas“ (z. B. „Sollwert als Variable“) lehnte richtige Lösungen ab, wenn das Programm nur einmal pro Sekunde misst.",
-  "schulserver": "0.17.26",
+  "notes": "Neu: Nach einer gelösten Aufgabe steht jetzt deutlich „Jetzt die Schaltung bauen, Arduino einstecken und hochladen!“ – mit Knopf zum Hochladen; nach dem Hochladen wird der Schritt abgehakt. Behoben: Die Prüfung „Sensor bewirkt etwas“ (z. B. „Sollwert als Variable“) lehnte richtige Lösungen ab, wenn das Programm nur einmal pro Sekunde misst. 0.33.27 ist inhaltlich gleich wie 0.33.26, aber neu gebaut, weil ein Virenscanner 0.33.26 fälschlich gemeldet hat.",
+  "schulserver": "0.17.27",
   "schulserverZip": "Codekaefer-Schulserver.zip",
-  "schulserverNotes": "Passend zu Codekäfer 0.33.26 (keine Änderungen am Schulserver)."
+  "schulserverNotes": "Passend zu Codekäfer 0.33.27 (keine Änderungen am Schulserver)."
 }
