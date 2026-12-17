@@ -1,8 +1,8 @@
 {
-  "version": "0.33.27",
+  "version": "0.33.28",
   "zip": "Codekaefer.zip",
-  "notes": "Neu: Nach einer gelösten Aufgabe steht jetzt deutlich „Jetzt die Schaltung bauen, Arduino einstecken und hochladen!“ – mit Knopf zum Hochladen; nach dem Hochladen wird der Schritt abgehakt. Behoben: Die Prüfung „Sensor bewirkt etwas“ (z. B. „Sollwert als Variable“) lehnte richtige Lösungen ab, wenn das Programm nur einmal pro Sekunde misst. 0.33.27 ist inhaltlich gleich wie 0.33.26, aber neu gebaut, weil ein Virenscanner 0.33.26 fälschlich gemeldet hat.",
-  "schulserver": "0.17.27",
+  "notes": "Neu: Knopf „Aufgabe überspringen“ auf der Aufgabenkarte (am Ende der Grundlagen geht es mit der Auswahl Projekte oder Anhang weiter); das Eigenschaften-Fenster verdeckt das ausgewählte Bauteil oder Kabel nicht mehr; Link zur Homepage codekaefer.de im Startfenster und in den Einstellungen.",
+  "schulserver": "0.17.28",
   "schulserverZip": "Codekaefer-Schulserver.zip",
-  "schulserverNotes": "Passend zu Codekäfer 0.33.27 (keine Änderungen am Schulserver)."
+  "schulserverNotes": "Neu: Link „Skript & Anleitungen“ zur Homepage oben rechts in der Lehrer-Oberfläche."
 }
