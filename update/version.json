@@ -1,8 +1,8 @@
 {
-  "version": "0.33.24",
+  "version": "0.33.25",
   "zip": "Codekaefer.zip",
-  "notes": "Neu: Blöcke „C++-Code“ für eigenen Code; Anmeldung fragt bei gleichem oder ähnlichem Namen nach; „Zurück zur Anmeldung“; ESP32 mit unbekanntem USB-Chip wird gefunden; USB-Stick lässt sich nach dem Schließen wieder auswerfen.",
-  "schulserver": "0.17.24",
+  "notes": "Neu: Nach einer gelösten Skript-Aufgabe geht es auf Wunsch gleich mit der nächsten weiter; Hinweis auf den praktischen Teil; Seite im Skript bei jeder Aufgabe; genauere Prüfung der Aufgaben; Treppenhauslicht 5 statt 10 Sekunden; Lüfter lässt sich in die Steckplatine stecken.",
+  "schulserver": "0.17.25",
   "schulserverZip": "Codekaefer-Schulserver.zip",
-  "schulserverNotes": "Neu: Anfragen „Ich bin … von Platz …“ im Klassenzimmer (Projekte mitnehmen), Einträge im Lernstand zusammenführen, Projektzahl im Lernstand."
+  "schulserverNotes": "Neu: Im Lernstand steht bei den Aufgaben zum Skript die Seite im Schülerskript."
 }
