@@ -1,8 +1,8 @@
 {
-  "version": "0.33.25",
+  "version": "0.33.26",
   "zip": "Codekaefer.zip",
-  "notes": "Neu: Nach einer gelösten Skript-Aufgabe geht es auf Wunsch gleich mit der nächsten weiter; Hinweis auf den praktischen Teil; Seite im Skript bei jeder Aufgabe; genauere Prüfung der Aufgaben; Treppenhauslicht 5 statt 10 Sekunden; Lüfter lässt sich in die Steckplatine stecken.",
-  "schulserver": "0.17.25",
+  "notes": "Neu: Nach einer gelösten Aufgabe steht jetzt deutlich „Jetzt die Schaltung bauen, Arduino einstecken und hochladen!“ – mit Knopf zum Hochladen; nach dem Hochladen wird der Schritt abgehakt. Behoben: Die Prüfung „Sensor bewirkt etwas“ (z. B. „Sollwert als Variable“) lehnte richtige Lösungen ab, wenn das Programm nur einmal pro Sekunde misst.",
+  "schulserver": "0.17.26",
   "schulserverZip": "Codekaefer-Schulserver.zip",
-  "schulserverNotes": "Neu: Im Lernstand steht bei den Aufgaben zum Skript die Seite im Schülerskript."
+  "schulserverNotes": "Passend zu Codekäfer 0.33.26 (keine Änderungen am Schulserver)."
 }
