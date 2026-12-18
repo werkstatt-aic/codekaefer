@@ -1,8 +1,8 @@
 {
-  "version": "0.33.28",
+  "version": "0.33.29",
   "zip": "Codekaefer.zip",
-  "notes": "Neu: Knopf „Aufgabe überspringen“ auf der Aufgabenkarte (am Ende der Grundlagen geht es mit der Auswahl Projekte oder Anhang weiter); das Eigenschaften-Fenster verdeckt das ausgewählte Bauteil oder Kabel nicht mehr; Link zur Homepage codekaefer.de im Startfenster und in den Einstellungen.",
-  "schulserver": "0.17.28",
+  "notes": "Neu: Updates beginnen sofort (bisher im Schulnetz bis zu 3 Minuten Warten) – ab dem nächsten Update, dieses läuft noch wie bisher. Keine unlesbare Meldung mehr hinter dem Einstellungsfenster; Meldungen stehen über offenen Fenstern statt dahinter.",
+  "schulserver": "0.17.29",
   "schulserverZip": "Codekaefer-Schulserver.zip",
-  "schulserverNotes": "Neu: Link „Skript & Anleitungen“ zur Homepage oben rechts in der Lehrer-Oberfläche."
+  "schulserverNotes": "Passend zu Codekäfer 0.33.29 (keine Änderungen am Schulserver)."
 }
