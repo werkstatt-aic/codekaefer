@@ -1,8 +1,8 @@
 {
-  "version": "0.33.29",
+  "version": "0.33.30",
   "zip": "Codekaefer.zip",
-  "notes": "Neu: Updates beginnen sofort (bisher im Schulnetz bis zu 3 Minuten Warten) – ab dem nächsten Update, dieses läuft noch wie bisher. Keine unlesbare Meldung mehr hinter dem Einstellungsfenster; Meldungen stehen über offenen Fenstern statt dahinter.",
-  "schulserver": "0.17.29",
+  "notes": "Neu: Erweiterung RGB-Matrix (HUB75) mit Farbbild-Editor, Lauftext und Blinken; Bibliotheken von Erweiterungen ohne neues opsi-Paket.",
+  "schulserver": "0.17.30",
   "schulserverZip": "Codekaefer-Schulserver.zip",
-  "schulserverNotes": "Passend zu Codekäfer 0.33.29 (keine Änderungen am Schulserver)."
+  "schulserverNotes": "Passend zu Codekäfer 0.33.30 (keine Änderungen am Schulserver)."
 }
