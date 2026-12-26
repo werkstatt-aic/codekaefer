@@ -1,8 +1,8 @@
 {
-  "version": "0.33.30",
+  "version": "0.33.31",
   "zip": "Codekaefer.zip",
-  "notes": "Neu: Erweiterung RGB-Matrix (HUB75) mit Farbbild-Editor, Lauftext und Blinken; Bibliotheken von Erweiterungen ohne neues opsi-Paket.",
-  "schulserver": "0.17.30",
+  "notes": "RGB-Matrix: neuer Block „einrichten mit eigenen Anschlüssen“; Leitungen werden einzeln und übersichtlich gelegt (statt Flachbandkabel), Knopf „Leitungen neu legen“.",
+  "schulserver": "0.17.31",
   "schulserverZip": "Codekaefer-Schulserver.zip",
-  "schulserverNotes": "Passend zu Codekäfer 0.33.30 (keine Änderungen am Schulserver)."
+  "schulserverNotes": "Passend zu Codekäfer 0.33.31 (keine Änderungen am Schulserver)."
 }
