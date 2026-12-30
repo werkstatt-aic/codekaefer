@@ -1,8 +1,8 @@
 {
-  "version": "0.33.32",
+  "version": "0.33.33",
   "zip": "Codekaefer.zip",
-  "notes": "Neu: mehrere Blöcke auf einmal auswählen (Strg + Klick oder Rahmen ziehen) und gemeinsam verschieben, löschen oder kopieren – dafür aktueller Block-Editor (Blockly 11).",
-  "schulserver": "0.17.32",
+  "notes": "Mehrfachauswahl verbessert: Strg + Klick wählt Blöcke zuverlässig aus, Strg + Rahmen ziehen wählt alle Blöcke im Rahmen; ausgewählte Blöcke wandern gemeinsam (auch aus verschiedenen Ketten), Entf, Strg+C/V und Strg+A wirken auf alle.",
+  "schulserver": "0.17.33",
   "schulserverZip": "Codekaefer-Schulserver.zip",
-  "schulserverNotes": "Passend zu Codekäfer 0.33.32 (keine Änderungen am Schulserver)."
+  "schulserverNotes": "Passend zu Codekäfer 0.33.33 (keine Änderungen am Schulserver)."
 }
