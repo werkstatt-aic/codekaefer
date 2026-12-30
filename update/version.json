@@ -1,8 +1,8 @@
 {
-  "version": "0.33.34",
+  "version": "0.33.35",
   "zip": "Codekaefer.zip",
-  "notes": "Mehrfachauswahl: Beim gemeinsamen Ziehen werden genau die ausgewählten Blöcke herausgenommen, die Kette schließt sich dahinter wieder; direkt aufeinanderfolgende bleiben verbunden und rasten beim Ablegen gemeinsam ein. Danach lassen sich die Blöcke wieder einzeln greifen.",
-  "schulserver": "0.17.34",
+  "notes": "Lernstand mitnehmen: Unter „Aufgaben“ speichert „Lernstand speichern …“ alle gelösten Aufgaben samt Lösungen in einer Datei; „Lernstand übernehmen …“ trägt sie zuhause oder in der Schule ein. Anschluss D13 zählt bei der Aufgabenprüfung wie die integrierte LED. Übersprungene, unveränderte Aufgaben hinterlassen kein leeres Projekt mehr. Beim gemeinsamen Ziehen ausgewählter Blöcke leuchtet die Einrast-Stelle und die Blöcke machen Platz. Calliope mini 1/2 und 3 sehen aus wie die echten Platinen (Motoranschlüsse an der richtigen Stelle).",
+  "schulserver": "0.17.35",
   "schulserverZip": "Codekaefer-Schulserver.zip",
-  "schulserverNotes": "Passend zu Codekäfer 0.33.34 (keine Änderungen am Schulserver)."
+  "schulserverNotes": "Passend zu Codekäfer 0.33.35 (keine Änderungen am Schulserver)."
 }
