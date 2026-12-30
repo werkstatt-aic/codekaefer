@@ -1,8 +1,8 @@
 {
-  "version": "0.33.33",
+  "version": "0.33.34",
   "zip": "Codekaefer.zip",
-  "notes": "Mehrfachauswahl verbessert: Strg + Klick wählt Blöcke zuverlässig aus, Strg + Rahmen ziehen wählt alle Blöcke im Rahmen; ausgewählte Blöcke wandern gemeinsam (auch aus verschiedenen Ketten), Entf, Strg+C/V und Strg+A wirken auf alle.",
-  "schulserver": "0.17.33",
+  "notes": "Mehrfachauswahl: Beim gemeinsamen Ziehen werden genau die ausgewählten Blöcke herausgenommen, die Kette schließt sich dahinter wieder; direkt aufeinanderfolgende bleiben verbunden und rasten beim Ablegen gemeinsam ein. Danach lassen sich die Blöcke wieder einzeln greifen.",
+  "schulserver": "0.17.34",
   "schulserverZip": "Codekaefer-Schulserver.zip",
-  "schulserverNotes": "Passend zu Codekäfer 0.33.33 (keine Änderungen am Schulserver)."
+  "schulserverNotes": "Passend zu Codekäfer 0.33.34 (keine Änderungen am Schulserver)."
 }
