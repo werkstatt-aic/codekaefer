@@ -1,8 +1,8 @@
 {
-  "version": "0.33.31",
+  "version": "0.33.32",
   "zip": "Codekaefer.zip",
-  "notes": "RGB-Matrix: neuer Block „einrichten mit eigenen Anschlüssen“; Leitungen werden einzeln und übersichtlich gelegt (statt Flachbandkabel), Knopf „Leitungen neu legen“.",
-  "schulserver": "0.17.31",
+  "notes": "Neu: mehrere Blöcke auf einmal auswählen (Strg + Klick oder Rahmen ziehen) und gemeinsam verschieben, löschen oder kopieren – dafür aktueller Block-Editor (Blockly 11).",
+  "schulserver": "0.17.32",
   "schulserverZip": "Codekaefer-Schulserver.zip",
-  "schulserverNotes": "Passend zu Codekäfer 0.33.31 (keine Änderungen am Schulserver)."
+  "schulserverNotes": "Passend zu Codekäfer 0.33.32 (keine Änderungen am Schulserver)."
 }
