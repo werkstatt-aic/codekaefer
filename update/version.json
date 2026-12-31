@@ -1,8 +1,8 @@
 {
-  "version": "0.33.36",
+  "version": "0.33.37",
   "zip": "Codekaefer.zip",
-  "notes": "Calliope mini: Beim Wechsel der Motorrichtung hält der Motor kurz an, damit der Calliope nicht neu startet. Beim mini 1/2 sind alle drei GND-Kontakte der Motor-Reihe anschließbar. Anleitung „Calliope mini“ mit den neuen Platinenbildern und der Lage der Motoranschlüsse je Modell.",
-  "schulserver": "0.17.36",
+  "notes": "Calliope mini 1/2: Motor A und B am echten Gerät richtig zugeordnet; Motoren laufen sanft an (Zwischenstufe), Richtungswechsel mit kurzer Pause – kein Neustart mehr bei voller Kraft.\nLernstand mitnehmen nach neuen Regeln: nur geprüfte Lösungen, pro Aufgabe ein Projekt, Zusatz (zuhause)/(Schule)/(extern); zuhause gelöste Aufgaben bekommen im Lernstand ein Haus, zuhause angefangene ein halbes Haus.\nÜberspringen: leeres übersprungenes Projekt wird gelöscht.\nSerieller Monitor verbindet nach dem Hochladen von selbst, wenn das Programm etwas ausgibt; Calliope/micro:bit jetzt auch im seriellen Monitor; Anschlusswahl beim Hochladen bleibt nicht mehr auf COM1 hängen.\nNeuer Block „Lautstärke am Schallsensor“ (0 bis 1023).\nSchülerskript: Seite 9 mit Aufgaben zu Servo und Relais statt Beispielprogrammen; Seite 17 Schallsensor mit neuem Block und Kasten „Infos für Profis“; Musterlösungen angepasst.",
+  "schulserver": "0.17.37",
   "schulserverZip": "Codekaefer-Schulserver.zip",
-  "schulserverNotes": "Passend zu Codekäfer 0.33.36 (keine Änderungen am Schulserver)."
+  "schulserverNotes": "Lernstand: Haus und halbes Haus für zuhause gelöste bzw. zuhause angefangene Aufgaben (Tooltip, Legende, CSV).\nAbgaben: Schüler, die während der Prüfung nicht angemeldet waren, werden angezeigt („keine Abgabe – war während der Prüfung nicht angemeldet“).\nNeue Schnittstelle zum Löschen ersetzter Projekte (für „Lernstand mitnehmen“)."
 }
